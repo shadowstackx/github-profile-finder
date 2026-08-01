@@ -10,6 +10,12 @@ A modern and responsive **React** application that allows users to search GitHub
 ![Vite](https://img.shields.io/badge/Vite-Build-purple?logo=vite)
 ![GitHub API](https://img.shields.io/badge/API-GitHub-black?logo=github)
 
+## 🌐 Live Demo
+
+[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-Visit_Website-success?style=for-the-badge)](https://github-profile-finder-shadowstackx.vercel.app/)
+
+[![Source Code](https://img.shields.io/badge/📂_Source_Code-GitHub-black?style=for-the-badge&logo=github)](https://github.com/shadowstackx/github-profile-finder)
+
 </div>
 
 ---
