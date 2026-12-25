@@ -10,6 +10,18 @@ body {
   color: #24292f;
 }
 
+h1 {
+  color: #111827;
+}
+
+input {
+  color: #111827;
+}
+
+input::placeholder {
+  color: #6b7280;
+  opacity: 1;
+}
 .app {
   min-height: 100vh;
   padding: 50px 20px;
